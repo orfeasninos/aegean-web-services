@@ -1,0 +1,124 @@
+{
+  "_comment": "Single source for the JSON-LD in index.html. Edit here, then run `npm run build`. Do not add address, phone, opening hours, areaServed, prices or ratings unless they are real.",
+
+  "siteUrl": "https://aegeanwebservices.gr/",
+  "inLanguage": "el",
+
+  "ids": {
+    "organization": "https://aegeanwebservices.gr/#organization",
+    "website": "https://aegeanwebservices.gr/#website",
+    "webpage": "https://aegeanwebservices.gr/#webpage",
+    "logo": "https://aegeanwebservices.gr/#logo",
+    "portfolio": "https://aegeanwebservices.gr/#portfolio",
+    "founder": "https://milos.guide/#founder",
+    "milosGuide": "https://milos.guide/#organization"
+  },
+
+  "organization": {
+    "name": "Aegean Web Services",
+    "alternateName": "Aegean",
+    "email": "contact@aegeanwebservices.gr",
+    "description": "Κατασκευή ιστοσελίδων για ταβέρνες, καταλύματα και μικρές επιχειρήσεις. Γρήγορες, ασφαλείς και έτοιμες για τη Google, χωρίς WordPress να συντηρείτε.",
+    "slogan": "Ιστοσελίδες που ανοίγουν αμέσως.",
+    "logo": {
+      "url": "https://aegeanwebservices.gr/assets/logo-square.png",
+      "width": 512,
+      "height": 512
+    },
+    "image": "https://aegeanwebservices.gr/assets/og-image.png",
+    "sameAs": [
+      "https://www.google.com/maps?cid=11378642595655857267"
+    ],
+    "contactUrl": "https://aegeanwebservices.gr/#contact",
+    "knowsLanguage": ["el", "en"],
+    "availableLanguage": ["Greek", "English"],
+    "knowsAbout": [
+      "Κατασκευή ιστοσελίδων",
+      "Στατικές ιστοσελίδες",
+      "Web performance",
+      "Core Web Vitals",
+      "SEO",
+      "Structured data",
+      "Προσβασιμότητα",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Astro",
+      "Ιστοσελίδες για εστίαση και τουρισμό"
+    ]
+  },
+
+  "founder": {
+    "name": "Orfeas"
+  },
+
+  "milosGuide": {
+    "name": "Milos.guide",
+    "url": "https://milos.guide/"
+  },
+
+  "website": {
+    "name": "Aegean Web Services",
+    "description": "Κατασκευή ιστοσελίδων για ταβέρνες, καταλύματα και μικρές επιχειρήσεις."
+  },
+
+  "services": [
+    {
+      "slug": "website",
+      "name": "Νέα ιστοσελίδα",
+      "serviceType": "Κατασκευή ιστοσελίδων",
+      "description": "Γρήγορη, στατική ιστοσελίδα στα μέτρα της επιχείρησης, χωρίς ανάγκη συντήρησης."
+    },
+    {
+      "slug": "landing",
+      "name": "Landing page",
+      "serviceType": "Landing pages",
+      "description": "Σελίδα μίας ενότητας για προϊόν, καμπάνια ή υπηρεσία."
+    },
+    {
+      "slug": "performance",
+      "name": "Βελτίωση ταχύτητας",
+      "serviceType": "Βελτιστοποίηση ταχύτητας",
+      "description": "Βελτίωση ταχύτητας και Core Web Vitals υπάρχουσας ιστοσελίδας."
+    }
+  ],
+
+  "home": {
+    "name": "Aegean Web Services | Κατασκευή Ιστοσελίδων",
+    "description": "Κατασκευή ιστοσελίδων για ταβέρνες, καταλύματα και μικρές επιχειρήσεις. Γρήγορες, ασφαλείς και έτοιμες για τη Google, χωρίς WordPress να συντηρείτε.",
+    "dateModified": "2026-11-14",
+    "sections": [
+      { "name": "Έργα", "anchor": "#work" },
+      { "name": "Τι κερδίζετε", "anchor": "#why" },
+      { "name": "Επικοινωνία", "anchor": "#contact" }
+    ]
+  },
+
+  "portfolio": [
+    {
+      "name": "Barko Tavern",
+      "url": "https://barkotavernmilos.com",
+      "description": "Ιστοσελίδα για ταβέρνα στη Μήλο, με μενού, gallery και κρατήσεις, σε δύο γλώσσες και με σκούρο/ανοιχτό θέμα.",
+      "image": "https://aegeanwebservices.gr/assets/work-barko.svg",
+      "inLanguage": ["el", "en"],
+      "genre": "Ταβέρνα",
+      "locationCreated": "Μήλος"
+    },
+    {
+      "name": "Acropolis View Apartment",
+      "url": "https://acropolisviewapartment.gr",
+      "description": "Ιστοσελίδα για διαμέρισμα βραχυχρόνιας μίσθωσης με θέα στην Ακρόπολη: χώροι, παροχές και άμεση επικοινωνία για κρατήσεις.",
+      "image": "https://aegeanwebservices.gr/assets/work-acropolis.svg",
+      "genre": "Κατάλυμα",
+      "locationCreated": "Αθήνα"
+    },
+    {
+      "name": "Milos.guide",
+      "url": "https://milos.guide",
+      "description": "Ανεξάρτητος ταξιδιωτικός οδηγός για τη Μήλο: διαμονή, φαγητό, παραλίες και αξιοθέατα. Χωρίς διαφημίσεις.",
+      "image": "https://aegeanwebservices.gr/assets/work-milos.svg",
+      "genre": "Ταξιδιωτικός οδηγός",
+      "about": "Μήλος"
+    }
+  ]
+}
