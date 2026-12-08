@@ -1,8 +1,0 @@
-{
-  "name": "aegean-web-services",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "build": "node scripts/build-jsonld.mjs"
-  }
-}
